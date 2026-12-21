@@ -1,6 +1,6 @@
 /**
  * KineticType — Minimalist Studio Logic
- */
+ */dftyghuertyu
 
 document.addEventListener('DOMContentLoaded', () => {
   const canvasMount = document.getElementById('canvasMount');
